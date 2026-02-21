@@ -12,7 +12,7 @@ class HolaMundo extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: ThemeData.from(colorScheme: ColorScheme.dark(onPrimary: Colors.deepOrange)),
+      theme: ThemeData.from(colorScheme: ColorScheme.dark(onPrimary: Colors.indigo)),
       home: Home(),
     );
   }
