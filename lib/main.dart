@@ -10,8 +10,9 @@ class HolaMundo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
+      theme: ThemeData.from(colorScheme: ColorScheme.dark(onPrimary: Colors.deepOrange)),
       home: Home(),
     );
   }
